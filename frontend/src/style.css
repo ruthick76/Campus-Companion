@@ -1,0 +1,9 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #172b3a; background: #eef4f4; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+.card { width: min(100%, 560px); padding: 40px; border-radius: 20px; background: white; box-shadow: 0 18px 55px #18374412; }
+.eyebrow { color: #138776; letter-spacing: .14em; font-weight: 700; font-size: 12px; }
+h1 { margin: 8px 0; font-size: clamp(30px, 6vw, 42px); }
+.status { margin-top: 28px; padding: 14px 16px; border-radius: 10px; background: #fff5dd; color: #76520c; font-weight: 650; }
+.status.connected { background: #e4f6ee; color: #176243; }
+.error { color: #a13c36; }
