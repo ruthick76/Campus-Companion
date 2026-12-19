@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Campus Companion
 
 Step 1 starter: React/Vite frontend and FastAPI backend connectivity.
@@ -22,3 +23,6 @@ npm run dev
 ```
 
 Open http://localhost:5173. The page requests `GET /api/health`; the API is available at http://localhost:8000/api/health.
+=======
+# Campus-Companion
+>>>>>>> 643e36d93b8372762e08e3fae7241f38ec3a0f4e
