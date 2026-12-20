@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useVoiceAssistant } from './hooks/useVoiceAssistant.js'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000'
+const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 
 export default function App() {
   const [status, setStatus] = useState('Checking backend…')
@@ -28,7 +28,7 @@ export default function App() {
   return <main className="card">
     <p className="eyebrow">CAMPUS COMPANION</p>
     <h1>Your placement assistant</h1>
-    <p>Step 1 setup: frontend and backend connectivity.</p>
+    <p>Step 2: browser voice input and playback.</p>
     <div className={`status ${status === 'Backend connected' ? 'connected' : ''}`} role="status">{status}</div>
     <p className="voice-state" aria-live="polite">{voice.state === 'listening' ? 'Listening…' : voice.state === 'speaking' ? 'Speaking…' : 'Ready'}</p>
     <div className="controls">

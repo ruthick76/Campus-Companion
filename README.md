@@ -1,7 +1,7 @@
-<<<<<<< HEAD
+ 
 # Campus Companion
 
-Step 1 starter: React/Vite frontend and FastAPI backend connectivity.
+Step 2: React/Vite voice input and browser speech playback, with a FastAPI health endpoint.
 
 ## Run locally
 
@@ -22,7 +22,5 @@ Copy-Item .env.example .env
 npm run dev
 ```
 
-Open http://localhost:5173. The page requests `GET /api/health`; the API is available at http://localhost:8000/api/health.
-=======
-# Campus-Companion
->>>>>>> 643e36d93b8372762e08e3fae7241f38ec3a0f4e
+Open http://localhost:5173. Allow microphone access, select **Start speaking**, then try **Test speech** to hear the transcript or a sample. The health API is at http://127.0.0.1:8000/api/health. Speech is not connected to an AI backend in this step.
+  
